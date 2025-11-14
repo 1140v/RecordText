@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_note"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    app:cardBackgroundColor="?attr/colorSurfaceVariant"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp">
+
+        <View
+            android:id="@+id/view_priority"
+            android:layout_width="4dp"
+            android:layout_height="match_parent"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginEnd="8dp"
+            android:background="?attr/colorPrimary" />
+
+        <TextView
+            android:id="@+id/tv_note_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@+id/view_priority"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:text="笔记标题"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_note_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_note_title"
+            android:layout_marginTop="6dp"
+            android:layout_toEndOf="@+id/view_priority"
+            android:ellipsize="end"
+            android:maxLines="4"
+            android:text="笔记内容预览"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="14sp" />
+
+        <ImageView
+            android:id="@+id/iv_note_image"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_note_content"
+            android:layout_marginTop="8dp"
+            android:layout_toEndOf="@+id/view_priority"
+            android:adjustViewBounds="true"
+            android:maxHeight="150dp"
+            android:scaleType="centerCrop"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tv_update_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/iv_note_image"
+            android:layout_marginTop="6dp"
+            android:layout_toEndOf="@+id/view_priority"
+            android:text="[工作] 2023-06-15 15:30\n提醒: 06月20日 10:00 [提醒]"
+            android:textColor="?attr/colorPrimary"
+            android:textSize="11sp"
+            android:lineSpacingExtra="2dp" />
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView> 

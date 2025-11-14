@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.RecordText" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 窗口背景 -->
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        
+        <!-- Material Design 3 颜色系统 -->
+        <item name="colorPrimary">@color/orange_primary</item>
+        <item name="colorPrimaryDark">@color/orange_dark</item>
+        <item name="colorPrimaryContainer">@color/orange_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorSecondary">@color/orange_accent</item>
+        <item name="colorSecondaryContainer">@color/orange_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorOnSecondaryContainer">@color/white</item>
+        <item name="colorTertiary">@color/orange_dark</item>
+        <item name="colorTertiaryContainer">@color/orange_dark</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorOnTertiaryContainer">@color/white</item>
+        <item name="colorSurface">@color/background</item>
+        <item name="colorSurfaceVariant">@color/card_background</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/gray</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/error</item>
+        <item name="colorOnErrorContainer">@color/white</item>
+        
+        <!-- Material Design 2 兼容性属性 -->
+        <item name="colorAccent">?attr/colorSecondary</item>
+        <item name="android:textColorPrimary">?attr/colorOnSurface</item>
+        <item name="android:textColorSecondary">?attr/colorOnSurfaceVariant</item>
+        
+        <!-- 卡片样式 -->
+        <item name="cardBackgroundColor">?attr/colorSurfaceVariant</item>
+        
+        <!-- 按钮样式 -->
+        <item name="materialButtonStyle">@style/Widget.Material3.Button</item>
+        <item name="floatingActionButtonStyle">@style/Widget.Material3.FloatingActionButton.Primary</item>
+        
+        <!-- 输入框样式 -->
+        <item name="textInputStyle">@style/Widget.Material3.TextInputLayout.OutlinedBox</item>
+        
+        <!-- 底部导航栏样式 -->
+        <item name="bottomNavigationStyle">@style/Widget.Material3.BottomNavigationView</item>
+        
+        <!-- 对话框样式 -->
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.App.MaterialAlertDialog</item>
+        
+        <!-- 卡片样式 -->
+        <item name="materialCardViewStyle">@style/Widget.Material3.CardView.Elevated</item>
+    </style>
+
+    <!-- 默认主题 -->
+    <style name="Theme.RecordText" parent="Base.Theme.RecordText" />
+</resources>
